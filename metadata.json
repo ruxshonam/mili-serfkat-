@@ -1,0 +1,6 @@
+{
+  "name": "MILLIY TEST PRO",
+  "description": "O‘zbekiston milliy sertifikat va davlat imtihonlariga tayyorlanish uchun zamonaviy ta’lim va test platformasi.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
